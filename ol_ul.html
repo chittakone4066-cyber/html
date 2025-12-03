@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Nested List Example</title>
+    <style>
+        body {
+            font-family: Noto Sans Lao, sans-serif;
+            margin: 20px;
+        }
+
+        ul.main-list {
+            list-style-type: circle;
+        }
+
+        ul.main-list ol {
+            list-style-type: decimal;
+        }
+
+        ul.main-list ul {
+            list-style-type: upper-alpha;
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul class="main-list">
+
+        <li>DRINK
+            <ol>
+                <li>Beer</li>
+                <li>M150</li>
+                <li>Oishi</li>
+            </ol>
+        </li>
+
+        <li>FOOD
+            <ol style="list-style-type: upper-alpha;">
+                <li>Steak</li>
+                <li>Pizza</li>
+                <li>Spaghetti</li>
+            </ol>
+        </li>
+
+    </ul>
+
+</body>
+
+</html>

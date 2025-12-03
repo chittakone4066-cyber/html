@@ -1,0 +1,58 @@
+body {
+    background-color: #e8e8e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.table-container {
+    background: white;
+    border: 2px solid #333;
+    width: 1000px;
+}
+
+.yellow-header {
+    background-color: #ffeb3b;
+    height: 300px;
+    border-bottom: 2px solid #333;
+}
+
+.content-section {
+    padding: 40px 60px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.data-table th,
+.data-table td {
+    border: 2px solid #333;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.data-table th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+.data-table img {
+    width: 60px;
+    height: auto;
+}
+
+.total-row {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+.total-value {
+    color: #c00;
+    font-weight: bold;
+}

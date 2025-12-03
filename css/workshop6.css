@@ -1,0 +1,39 @@
+/*ກຳນົດສີພື້ນຫຼັງຂອງໜ້າເວັບ*/
+body {
+    background-color: #f0f2f5;
+}
+
+/*class ສຳຫຼັບກຳນົດ Logo ຂອງ facebook*/
+.facebook-logo {
+    color: #1877f2;
+    /*ສີຕົວໜັງສື*/
+    font-size: 3.75rem;
+    /*ຂະໜາດຕົວໜັງສື*/
+    font-weight: bold;
+    /*ຄວາມໜາຂອງຕົວໜັງສື*/
+}
+
+/*class ສຳຫຼັບກຳນົດສີປູ່ມ Login*/
+.btn-login {
+    background-color: #1877f2;
+}
+
+/*ຮູບແບບປຸ່ມເມື່ອເລື່ອນເມົ້າໄປຊີ້ໃຫ້ປ່ຽນສີ Login*/
+.btn-login:hover {
+    background-color: #166fe5;
+}
+
+/*class ສຳຫຼັບກຳນົດສີປຸ່ມ Create*/
+.btn-create {
+    background-color: #42b72a;
+}
+
+/*ຮູບແບບປຸ່ມເມື່ອເລື່ອນເມົ້າໄປຊີ້ໃຫ້ປ່ຽນສີ Create*/
+.btn-create:hover {
+    background-color: #36a420;
+}
+
+/*class ໃຊ້ສຳຫຼັບກຳນົດຄວາມໂຄ້ງມົນຂອງຂອບ*/
+.border-radius {
+    border-radius: 25px;
+}
